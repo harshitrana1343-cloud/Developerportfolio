@@ -1,5 +1,5 @@
 
-### Kavya pandey
+### Harshit Rana
 ### B.Tech Computer Science and Engineering (AI & ML) Student
 
 Email: hasrhitrana1343@gmail.com  
